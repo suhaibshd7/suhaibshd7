@@ -49,6 +49,5 @@ My work sits at the intersection of **radiology**, **deep learning**, and **open
 suhaib.shdefat@gmail.com
 
 ---
-Open to research collaborations, scholarship opportunities, and projects at the intersection of healthcare and technology.
 
 *Open to research collaborations, scholarship opportunities, and projects at the intersection of healthcare and technology.*
